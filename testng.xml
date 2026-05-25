@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ 
+
+<suite name="TestSuite">
+
+    <test name="SmokeTest">
+
+        <classes>
+
+            <class name="TestNgPractice.LoginTest"/>
+            <class name="TestNgPractice.TestGroups"/>
+
+ 
+        </classes>
+
+
+</test>
+
+</suite>
